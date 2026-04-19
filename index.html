@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidad — Kiana Family</title>
+<style>
+:root{--primary:#7C3AED;--text:#1a1a2e;--bg:#fff;--border:#e5e7eb}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+.header{background:var(--primary);color:#fff;padding:48px 24px 32px;text-align:center}
+.header h1{font-size:2rem;font-weight:800}
+.header p{opacity:.85;margin-top:8px}
+.lang-bar{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:16px;background:#f9fafb;border-bottom:1px solid var(--border)}
+.lang-bar a{padding:4px 12px;border-radius:20px;border:1px solid var(--border);font-size:13px;text-decoration:none;color:var(--text);cursor:pointer}
+.lang-bar a:hover,.lang-bar a.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.container{max-width:780px;margin:0 auto;padding:40px 24px 80px}
+.updated{color:#6b7280;font-size:13px;margin-bottom:32px}
+h2{font-size:1.25rem;font-weight:700;margin:36px 0 12px;color:var(--primary)}
+h3{font-size:1rem;font-weight:600;margin:20px 0 8px}
+p,li{font-size:15px;color:#374151;margin-bottom:10px}
+ul{padding-left:20px}
+li{margin-bottom:6px}
+.highlight{background:#f3f0ff;border-left:4px solid var(--primary);padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}
+.contact-box{background:#f9fafb;border:1px solid var(--border);border-radius:12px;padding:24px;margin-top:40px}
+.contact-box a{color:var(--primary)}
+.footer{text-align:center;padding:24px;color:#9ca3af;font-size:13px;border-top:1px solid var(--border)}
+.section{display:none}
+.section.active{display:block}
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>🏠 Kiana Family</h1>
+  <p>Política de Privacidad · Privacy Policy · Politique de Confidentialité</p>
+</div>
+<div class="lang-bar">
+  <a onclick="showLang('es',this)" class="active">🇪🇸 Español</a>
+  <a onclick="showLang('en',this)">🇬🇧 English</a>
+  <a onclick="showLang('fr',this)">🇫🇷 Français</a>
+  <a onclick="showLang('de',this)">🇩🇪 Deutsch</a>
+  <a onclick="showLang('it',this)">🇮🇹 Italiano</a>
+  <a onclick="showLang('pt',this)">🇧🇷 Português</a>
+</div>
+
+<div id="es" class="section active"><div class="container">
+  <p class="updated">Última actualización: abril 2026</p>
+  <div class="highlight">Kiana Family es una aplicación de asistente familiar inteligente. Tomamos muy en serio tu privacidad y la de tu familia.</div>
+  <h2>1. Datos que recogemos</h2>
+  <h3>Datos que tú nos proporcionas</h3>
+  <ul>
+    <li>Nombre y dirección de correo electrónico (para crear tu cuenta)</li>
+    <li>Eventos del calendario: títulos, fechas, notas</li>
+    <li>Elementos de la lista de la compra</li>
+    <li>Nombres de medicamentos y horarios de toma</li>
+    <li>Recordatorios personales</li>
+    <li>Mensajes del chat familiar</li>
+    <li>Nombre de tu familia e invitaciones a miembros</li>
+  </ul>
+  <h3>Datos recogidos automáticamente</h3>
+  <ul>
+    <li>Token del dispositivo para notificaciones push (anónimo, no vinculado a tu identidad)</li>
+    <li>Idioma del dispositivo</li>
+    <li>Datos de uso de anuncios a través de Google AdMob (solo usuarios gratuitos)</li>
+  </ul>
+  <h2>2. Cómo usamos tus datos</h2>
+  <ul>
+    <li>Sincronizar tu calendario, lista de la compra y familia en tiempo real</li>
+    <li>Enviar recordatorios y notificaciones que tú configuras</li>
+    <li>Generar resúmenes diarios personalizados con Kiana (IA)</li>
+    <li>Mostrar sugerencias de compra basadas en tu historial</li>
+    <li>Mostrar anuncios relevantes a usuarios gratuitos</li>
+    <li>Mejorar el servicio y corregir errores</li>
+  </ul>
+  <h2>3. Terceros con acceso a datos</h2>
+  <ul>
+    <li><strong>Supabase</strong> — base de datos y autenticación segura (servidores en la UE). <a href="https://supabase.com/privacy" target="_blank">Ver política</a></li>
+    <li><strong>Groq / Meta Llama</strong> — procesamiento del asistente de voz. Solo se envía el texto de tu comando de voz, nunca datos personales adicionales. <a href="https://groq.com/privacy-policy/" target="_blank">Ver política</a></li>
+    <li><strong>Google AdMob</strong> — anuncios para usuarios gratuitos. <a href="https://policies.google.com/privacy" target="_blank">Ver política</a></li>
+    <li><strong>Firebase (Google)</strong> — notificaciones push. <a href="https://firebase.google.com/support/privacy" target="_blank">Ver política</a></li>
+    <li><strong>ElevenLabs</strong> — síntesis de voz (solo usuarios premium). <a href="https://elevenlabs.io/privacy-policy" target="_blank">Ver política</a></li>
+    <li><strong>Open-Meteo</strong> — datos meteorológicos (sin datos personales). <a href="https://open-meteo.com/en/terms" target="_blank">Ver términos</a></li>
+  </ul>
+  <h2>4. Almacenamiento y seguridad</h2>
+  <p>Tus datos se almacenan en servidores de Supabase dentro de la Unión Europea. Las contraseñas están cifradas con bcrypt. Toda la comunicación se realiza por HTTPS/TLS.</p>
+  <p>No vendemos tus datos a terceros bajo ningún concepto.</p>
+  <h2>5. Tus derechos (GDPR)</h2>
+  <p>Si resides en la Unión Europea, tienes derecho a:</p>
+  <ul>
+    <li><strong>Acceder</strong> a los datos que tenemos sobre ti</li>
+    <li><strong>Rectificar</strong> datos incorrectos o incompletos</li>
+    <li><strong>Eliminar</strong> tu cuenta y todos tus datos (derecho al olvido)</li>
+    <li><strong>Exportar</strong> tus datos en formato legible (portabilidad)</li>
+    <li><strong>Oponerte</strong> al tratamiento para fines de marketing</li>
+    <li><strong>Revocar</strong> el consentimiento en cualquier momento</li>
+  </ul>
+  <p>Para ejercer cualquiera de estos derechos, escríbenos a <strong>privacy@kianafamily.app</strong>. Responderemos en un máximo de 30 días.</p>
+  <h2>6. Menores</h2>
+  <p>Kiana Family no está dirigida a menores de 13 años. No recogemos conscientemente datos de menores. Si eres padre/madre y crees que tu hijo ha creado una cuenta, contáctanos y eliminaremos los datos de inmediato.</p>
+  <h2>7. Retención de datos</h2>
+  <p>Conservamos tus datos mientras tu cuenta esté activa. Al eliminar tu cuenta (disponible en Ajustes → Eliminar cuenta), borramos todos tus datos en un plazo máximo de 30 días, excepto los que la ley nos obligue a conservar.</p>
+  <h2>8. Cambios en esta política</h2>
+  <p>Notificaremos los cambios relevantes mediante una notificación en la app con al menos 15 días de antelación. El uso continuado implica la aceptación de la política actualizada.</p>
+  <div class="contact-box">
+    <h3>📬 Contacto</h3>
+    <p>Para cualquier consulta sobre privacidad: <a href="mailto:privacy@kianafamily.app">privacy@kianafamily.app</a></p>
+    <p>También puedes solicitar la eliminación de tus datos directamente en la app: <strong>Ajustes → Eliminar cuenta</strong>.</p>
+  </div>
+</div></div>
+
+<div id="en" class="section"><div class="container">
+  <p class="updated">Last updated: April 2026</p>
+  <div class="highlight">Kiana Family is an intelligent family assistant app. We take your privacy seriously.</div>
+  <h2>1. Data We Collect</h2>
+  <h3>Data you provide</h3>
+  <ul>
+    <li>Name and email address (account creation)</li>
+    <li>Calendar events: titles, dates, notes</li>
+    <li>Shopping list items</li>
+    <li>Medication names and schedules</li>
+    <li>Personal reminders and family chat messages</li>
+  </ul>
+  <h3>Automatically collected</h3>
+  <ul>
+    <li>Anonymous push notification token</li>
+    <li>Device language</li>
+    <li>Ad usage data via Google AdMob (free users only)</li>
+  </ul>
+  <h2>2. How We Use Your Data</h2>
+  <ul>
+    <li>Real-time sync of calendar, shopping list, and family features</li>
+    <li>Send reminders and notifications you configure</li>
+    <li>Generate daily AI summaries with Kiana</li>
+    <li>Show relevant ads to free users</li>
+  </ul>
+  <h2>3. Third Parties</h2>
+  <ul>
+    <li><strong>Supabase</strong> — database &amp; authentication (EU servers)</li>
+    <li><strong>Groq / Meta Llama</strong> — voice assistant AI (only your voice command text is sent)</li>
+    <li><strong>Google AdMob</strong> — ads (free users only)</li>
+    <li><strong>Firebase (Google)</strong> — push notifications</li>
+    <li><strong>ElevenLabs</strong> — voice synthesis (premium users only)</li>
+  </ul>
+  <h2>4. Your Rights (GDPR)</h2>
+  <p>EU residents have the right to access, rectify, erase, export, and object to processing of their data. Contact us at <a href="mailto:privacy@kianafamily.app">privacy@kianafamily.app</a>. We respond within 30 days.</p>
+  <h2>5. Data Deletion</h2>
+  <p>Delete your account in <strong>Settings → Delete Account</strong>. All data is permanently erased within 30 days.</p>
+  <div class="contact-box"><h3>📬 Contact</h3><p><a href="mailto:privacy@kianafamily.app">privacy@kianafamily.app</a></p></div>
+</div></div>
+
+<div id="fr" class="section"><div class="container">
+  <p class="updated">Dernière mise à jour : avril 2026</p>
+  <div class="highlight">Kiana Family est une application d'assistant familial intelligent. Nous prenons votre vie privée très au sérieux.</div>
+  <h2>1. Données collectées</h2>
+  <ul>
+    <li>Nom et adresse e-mail (création de compte)</li>
+    <li>Événements du calendrier, liste de courses, médicaments, rappels</li>
+    <li>Messages du chat familial</li>
+    <li>Jeton de notification push (anonyme)</li>
+  </ul>
+  <h2>2. Vos droits (RGPD)</h2>
+  <p>Vous avez le droit d'accéder, de rectifier, de supprimer et d'exporter vos données. Contactez-nous à <a href="mailto:privacy@kianafamily.app">privacy@kianafamily.app</a>. Nous répondons dans un délai de 30 jours.</p>
+  <h2>3. Suppression du compte</h2>
+  <p>Supprimez votre compte dans <strong>Paramètres → Supprimer le compte</strong>. Toutes les données sont effacées sous 30 jours.</p>
+  <div class="contact-box"><h3>📬 Contact</h3><p><a href="mailto:privacy@kianafamily.app">privacy@kianafamily.app</a></p></div>
+</div></div>
+
+<div id="de" class="section"><div class="container">
+  <p class="updated">Zuletzt aktualisiert: April 2026</p>
+  <div class="highlight">Kiana Family ist eine intelligente Familien-Assistent-App. Wir nehmen Ihren Datenschutz sehr ernst.</div>
+  <h2>1. Erhobene Daten</h2>
+  <ul>
+    <li>Name und E-Mail-Adresse (Kontoerstellung)</li>
+    <li>Kalendereinträge, Einkaufsliste, Medikamente, Erinnerungen</li>
+    <li>Familien-Chat-Nachrichten</li>
+    <li>Anonymes Push-Benachrichtigungs-Token</li>
+  </ul>
+  <h2>2. Ihre Rechte (DSGVO)</h2>
+  <p>Sie haben das Recht auf Zugang, Berichtigung, Löschung und Datenportabilität. Kontakt: <a href="mailto:privacy@kianafamily.app">privacy@kianafamily.app</a>. Wir antworten innerhalb von 30 Tagen.</p>
+  <h2>3. Datenlöschung</h2>
+  <p>Löschen Sie Ihr Konto unter <strong>Einstellungen → Konto löschen</strong>. Alle Daten werden innerhalb von 30 Tagen gelöscht.</p>
+  <div class="contact-box"><h3>📬 Kontakt</h3><p><a href="mailto:privacy@kianafamily.app">privacy@kianafamily.app</a></p></div>
+</div></div>
+
+<div id="it" class="section"><div class="container">
+  <p class="updated">Ultimo aggiornamento: aprile 2026</p>
+  <div class="highlight">Kiana Family è un'app di assistente familiare intelligente. Prendiamo sul serio la tua privacy.</div>
+  <h2>1. Dati raccolti</h2>
+  <ul>
+    <li>Nome e indirizzo email (creazione account)</li>
+    <li>Eventi del calendario, lista della spesa, farmaci, promemoria</li>
+    <li>Messaggi della chat familiare</li>
+    <li>Token di notifica push (anonimo)</li>
+  </ul>
+  <h2>2. I tuoi diritti (GDPR)</h2>
+  <p>Hai il diritto di accedere, rettificare, cancellare ed esportare i tuoi dati. Contattaci: <a href="mailto:privacy@kianafamily.app">privacy@kianafamily.app</a>. Rispondiamo entro 30 giorni.</p>
+  <h2>3. Eliminazione dell'account</h2>
+  <p>Elimina il tuo account in <strong>Impostazioni → Elimina account</strong>. Tutti i dati vengono cancellati entro 30 giorni.</p>
+  <div class="contact-box"><h3>📬 Contatto</h3><p><a href="mailto:privacy@kianafamily.app">privacy@kianafamily.app</a></p></div>
+</div></div>
+
+<div id="pt" class="section"><div class="container">
+  <p class="updated">Última atualização: abril 2026</p>
+  <div class="highlight">Kiana Family é um aplicativo assistente familiar inteligente. Levamos sua privacidade muito a sério.</div>
+  <h2>1. Dados coletados</h2>
+  <ul>
+    <li>Nome e endereço de e-mail (criação de conta)</li>
+    <li>Eventos do calendário, lista de compras, medicamentos, lembretes</li>
+    <li>Mensagens do chat familiar</li>
+    <li>Token de notificação push (anônimo)</li>
+  </ul>
+  <h2>2. Seus direitos (LGPD/GDPR)</h2>
+  <p>Você tem direito de acessar, corrigir, excluir e exportar seus dados. Contato: <a href="mailto:privacy@kianafamily.app">privacy@kianafamily.app</a>. Respondemos em até 30 dias.</p>
+  <h2>3. Exclusão de conta</h2>
+  <p>Exclua sua conta em <strong>Configurações → Excluir conta</strong>. Todos os dados são apagados em até 30 dias.</p>
+  <div class="contact-box"><h3>📬 Contato</h3><p><a href="mailto:privacy@kianafamily.app">privacy@kianafamily.app</a></p></div>
+</div></div>
+
+<div class="footer">© 2026 Kiana Family · <a href="terms.html" style="color:#9ca3af">Términos de uso</a></div>
+
+<script>
+function showLang(code,el){
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.getElementById(code).classList.add('active');
+  document.querySelectorAll('.lang-bar a').forEach(a=>a.classList.remove('active'));
+  el.classList.add('active');
+}
+</script>
+</body>
+</html>
